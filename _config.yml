@@ -15,7 +15,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - LICENSE.md
-  - CLAUDE.md
+  - AGENTS.md
   - vendor
   - node_modules
   - package.json
