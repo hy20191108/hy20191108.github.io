@@ -31,6 +31,9 @@ links:
   - label: researchmap
     text: HaruhikoYoshioka
     url: https://researchmap.jp/HaruhikoYoshioka
+  - label: Lab
+    text: NAIST Software Engineering Laboratory
+    url: https://naist-se.github.io/
 locales:
   ja:
     image_alt: 吉岡春彦の画像
