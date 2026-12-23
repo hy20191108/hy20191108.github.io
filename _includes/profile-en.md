@@ -105,8 +105,8 @@ I compare human and AI code change proposals to understand the characteristics o
 
 ## Hackathons
 
-| Event       | Project                                                                                   | Contribution                                                                                                                                     |
-| :---------- | :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Event       | Project                                                                                   | Contribution                                                                                                                                                         |
+| :---------- | :---------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | JPHACKS2024 | [Eventpix][eventpix]: an app that extracts events from photos and adds them to a calendar | In this team project, I implemented a web API that extracts events from text and support for receiving content shared from other apps. [Mobile App][eventpix-mobile] |
 
 Awards at JPHACKS2024:
